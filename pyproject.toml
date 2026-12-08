@@ -1,0 +1,8 @@
+[project]
+name = "weatherproject"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.34.2",
+    "twilio-api>=0.1.1",
+]
